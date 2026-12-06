@@ -30,7 +30,40 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-attention-zoo-summary-of-ssms-and-transformers",
+        },{id: "post-ark-part-3",
+      
+        title: "Ark (Part-3)",
+      
+      description: "Kernels and Systems — Making Two Memories Fast",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/blog/2026/ark-part3/";
+        
+      },
+    },{id: "post-ark-part-2",
+      
+        title: "Ark (Part-2)",
+      
+      description: "Results — Hybrid Quality at a Fraction of the Memory",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/blog/2026/ark-part2/";
+        
+      },
+    },{id: "post-ark-part-1",
+      
+        title: "Ark (Part-1)",
+      
+      description: "Not Every Token Deserves Softmax",
+      section: "Posts",
+      handler: () => {
+        
+          window.location.href = "/blog/2026/ark-part1/";
+        
+      },
+    },{id: "post-attention-zoo-summary-of-ssms-and-transformers",
       
         title: "Attention Zoo: Summary of SSMs and Transformers",
       
